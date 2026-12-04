@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALLIANCE – Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="gallery-page">
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="navbar-brand">
+      <img src="images/logo.png" alt="ALLIANCE Logo">
+      <span class="logo-text">ALLIANCE</span>
+    </div>
+
+    <nav id="mainNav">
+      <a class="active" href="#top">Home</a>
+      <a href="#new">New</a>
+      <a href="#trending">Trending</a>
+      <a href="#articles">Articles</a>
+    </nav>
+
+    <a class="btn" href="login.html">Logout</a>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="top">
+
+    <div class="hero-video">
+      <video autoplay muted loop playsinline>
+        <source src="images/Grand Theft Auto VI Trailer 1.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="hero-text">
+      <small>GTA VI IS OUT!</small>
+      <h1>Beyond</h1>
+      <h1>the</h1>
+      <h1>Screen</h1>
+
+      <p>"Stepping into a new dimension of immersion"</p>
+      <a class="btn btn-primary" href="#new">Explore</a>
+    </div>
+
+  </section>
+
+  <!-- WELCOME CARD -->
+  <div class="welcome-card">
+    <h2>Welcome to the ALLIANCE Gallery, Player One!</h2>
+    <p>Browse our collection of featured games. Hover over any image to see it light up.</p>
+  </div>
+
+  <main>
+
+    <!-- NEW GAMES -->
+    <section class="section" id="new">
+      <div class="section-head">
+        <h2>New Games</h2>
+        <span>3 fresh releases</span>
+      </div>
+
+      <div class="grid-3">
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/gta.jpg" alt="GTA IV artwork">
+          </div>
+          <figcaption>GTA IV<small>Action-adventure</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/spiderman.jpg" alt="Spider-Man artwork">
+          </div>
+          <figcaption>Marvel's Spider-Man 2<small>Action-adventure</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/ass.jpg" alt="Assassin's Creed artwork">
+          </div>
+          <figcaption>Assassin's Creed Black Flag Resynced<small>Action-adventure</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TRENDING GAMES -->
+    <section class="section" id="trending">
+      <div class="section-head">
+        <h2>Trending Games</h2>
+        <span>6 crowd favorites</span>
+      </div>
+
+      <div class="grid-6">
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/gow.jpg" alt="God of War artwork">
+          </div>
+          <figcaption>God of War: Ragnarok<small>Action-adventure</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/ml.png" alt="Mobile Legends artwork">
+          </div>
+          <figcaption>Mobile Legends<small>MOBA</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/nba.png" alt="NBA artwork">
+          </div>
+          <figcaption>NBA 2K26<small>Sports</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/marvel.avif" alt="Marvel Rivals artwork">
+          </div>
+          <figcaption>Marvel Rivals<small>MOBA</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/hok.png" alt="Honor of Kings artwork">
+          </div>
+          <figcaption>Honor Of Kings<small>MOBA</small></figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/codm.png" alt="Call of Duty artwork">
+          </div>
+          <figcaption>Call Of Duty Garena<small>Action / Shooter</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GAME ARTICLES -->
+    <section class="section" id="articles">
+      <div class="section-head">
+        <h2>Game Articles</h2>
+        <span>Latest reads</span>
+      </div>
+
+      <div class="articles">
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/gtaarticle.png" alt="GTA article">
+          </div>
+          <figcaption>
+            <small>Article</small>
+            GTA 6 romance isn’t cheating, but highlights a common issue in real relationships
+          </figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/genshinarticle.png" alt="Genshin article">
+          </div>
+          <figcaption>
+            <small>Article</small>
+            Genshin Impact Dev's Next Game Planning Massive Change to Gacha System
+          </figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="thumb">
+            <img src="images/codmarticle.png" alt="Call of Duty article">
+          </div>
+          <figcaption>
+            <small>Article</small>
+            Don't talk about Call of Duty on a plane: a FaceTime chat triggered an airport evacuation
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-grid">
+
+      <div>
+        <span class="logo-text">ALLIANCE</span>
+        <p style="margin-top:6px">Created for CCS114 Web Technologies</p>
+      </div>
+
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li>Help Center</li>
+          <li>Help Forum</li>
+          <li>Video Tutorials</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li>Blogger Buzz</li>
+          <li>Events</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Developers</h4>
+        <ul>
+          <li>Blogger API</li>
+          <li>Developer Forum</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copy">&copy; 2026 ALLIANCE · University of Cabuyao</p>
+  </footer>
+
+  </script>
+
+</body>
+</html>

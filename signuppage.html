@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALLIANCE – Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Page 3 of 4: Signup -->
+  <div class="auth">
+    <aside class="auth-art">
+      <h2>Join the Game</h2>
+      <p>Create your account and unlock the full Alliance gallery.</p>
+    </aside>
+
+    <main class="auth-panel">
+      <div class="auth-card wide">
+        <header class="brand">
+          <span class="logo-text">ALLIANCE</span>
+          <span class="bar"></span>
+          <p>Create your player account.</p>
+        </header>
+
+        <!-- Submit button → back to Login page -->
+        <form action="login.html">
+          <div class="row">
+            <div>
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Juan">
+            </div>
+            <div>
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Dela Cruz">
+            </div>
+          </div>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="juan@example.com">
+
+          <label for="user">Username</label>
+          <input type="text" id="user" name="user" placeholder="Choose a username">
+
+          <div class="row">
+            <div>
+              <label for="pass">Password</label>
+              <input type="password" id="pass" name="pass" placeholder="Password">
+            </div>
+            <div>
+              <label for="confirm">Confirm Password</label>
+              <input type="password" id="confirm" name="confirm" placeholder="Confirm password">
+            </div>
+          </div>
+
+          <label>Sex</label>
+          <div class="radio-group">
+            <label><input type="radio" name="sex" value="male"> Male</label>
+            <label><input type="radio" name="sex" value="female"> Female</label>
+          </div>
+
+          <label for="bday">Birthday</label>
+          <input type="date" id="bday" name="bday">
+
+          <button type="submit" class="btn btn-primary btn-block">Submit</button>
+        </form>
+
+        <p class="footer-link"><a href="login.html">← Back to Login</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
