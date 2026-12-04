@@ -790,6 +790,35 @@ footer {
 }
 
 /* =========================================
+   GALLERY WELCOME CARD FIX
+   Keeps the card below the GTA VI video.
+========================================= */
+
+.gallery-page .welcome-card {
+    margin: 40px auto 0;
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    width: 90%;
+    background: #1e1c77;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 26px 32px;
+    text-align: center;
+    border-bottom: 5px solid var(--sky);
+}
+
+.gallery-page .welcome-card h2 {
+    color: var(--white);
+    font-size: 1.5rem;
+}
+
+.gallery-page .welcome-card p {
+    color: var(--white);
+    margin-top: 6px;
+}
+
+/* =========================================
    RESPONSIVE DESIGN
 ========================================= */
 
